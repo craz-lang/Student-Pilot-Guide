@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before You Sign: The Student Pilot Regret Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf2f5;--sf:#fff;--soft:#f5f8fa;--ink:#10283a;--mu:#53697a;--ln:#d4dfe6;--ac:#e35c37;--ok:#16845a;--wn:#a86c13;--shadow:0 12px 34px rgba(16,40,58,.07);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans',sans-serif;padding-bottom:86px}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.13;margin:0}
+main{max-width:850px;margin:0 auto;padding:24px 18px}
+section{display:none}section.on{display:block}
+h1{font-size:clamp(2.25rem,7vw,4.4rem);font-weight:800;letter-spacing:-.055em}
+h2{font-size:1.65rem;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+p.sub{color:var(--mu);margin:8px 0 18px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:var(--shadow)}
+button{font:inherit;cursor:pointer;color:inherit}
+.btn{background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:11px;padding:10px 16px;font-weight:600;font-size:.9rem}
+.btn.ac{background:var(--ac);color:#fff;border-color:var(--ac)}
+.btn:focus-visible,.chip:focus-visible,nav button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.hook{border-left:5px solid var(--ac);padding:8px 0 8px 16px;margin:20px 0}
+.big{font:800 2.3rem/1.1 Manrope,sans-serif;color:var(--ac)}
+.q .opts{display:flex;gap:8px;margin-top:10px}
+.q .opts button{flex:1;border:1px solid var(--ln);background:var(--sf);border-radius:11px;padding:10px;font-weight:600;font-size:.9rem}
+.q .opts button.right{border-color:#b8dfce;background:#effaf4;color:#155b3e}
+.q .opts button.wrong{border-color:#e9c99b;background:#fff8eb;color:#694b1c}
+.ans{display:none;margin-top:10px;font-size:.95rem;color:var(--mu)}.ans.show{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px}
+.chip{white-space:nowrap;border:1px solid var(--ln);background:var(--sf);border-radius:11px;padding:9px 13px;font-weight:600;font-size:.9rem}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+details{background:var(--sf);border:1px solid var(--ln);border-radius:12px;margin:9px 0;padding:0 14px}
+summary{cursor:pointer;padding:14px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--ac);font-weight:800}
+details[open] summary::after{content:"–"}
+details .b{padding-bottom:14px;color:var(--mu)}details .b b{color:var(--ink)}
+.tag{font-size:.78rem;color:var(--mu);font-weight:500}
+.flag{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--ln)}
+.flag:last-child{border:0}.flag input{width:19px;height:19px;margin-top:3px;accent-color:var(--ac);flex:none}
+.flag small{display:block;color:var(--mu)}
+.meter{height:12px;border-radius:99px;background:var(--ln);overflow:hidden;margin:10px 0}
+.meter i{display:block;height:100%;width:0;background:var(--ok);transition:width .2s,background .2s}
+.row{margin:12px 0}.row label{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--ac)}
+table{width:100%;border-collapse:collapse;font-size:1rem}td{padding:9px 0;border-bottom:1px solid var(--ln)}td:last-child{text-align:right;font-weight:700}
+.tot td{border:0;font:800 1.2rem Manrope,sans-serif;color:var(--ac)}
+.script{border-left:4px solid var(--ok);background:#effaf4;border-radius:0 13px 13px 0;padding:10px 12px;margin:10px 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--sf);border-top:1px solid var(--ln);display:flex;padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav button{flex:1;background:none;border:0;padding:10px 2px 9px;font-size:.74rem;font-weight:600;color:var(--mu)}
+nav button .i{display:block;font-size:1.3rem}nav button.on{color:var(--ac);font-weight:700}
+.note{font-size:.82rem;color:var(--mu);margin-top:20px}
+@media(max-width:600px){main{padding:16px 13px}.card{padding:15px;border-radius:15px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main>
+
+<section id="s0" class="on">
+<div class="hook"><div class="big" id="cnt">0%</div><p style="margin:6px 0 0;font-weight:600">of people who start flight training never earn a certificate, by AOPA’s older estimate. Many quit over money, schedule and school problems they could have spotted on day one.</p></div>
+<h1>Before you sign anything.</h1>
+<p class="sub">What pilots regret, what flight schools rarely volunteer, and how to check a school in 10 minutes. Start with 4 taps. This guide covers US (FAA) training and uses US dollars.</p>
+<div id="quiz"></div>
+<div class="card" id="qres" style="display:none"><b id="qscore"></b><p class="sub" style="margin-bottom:12px">Now see what pilots wish they had known.</p><button class="btn ac" onclick="go(1)">Read the regrets</button> <button class="btn" onclick="retry()">Retry quiz</button></div>
+</section>
+
+<section id="s1">
+<h2>Regrets, by stage</h2>
+<p class="sub">Tap a card for the lesson and the fix.</p>
+<div class="chips" id="chips"></div><div id="reg"></div>
+</section>
+
+<section id="s2">
+<h2>Red flag scanner</h2>
+<p class="sub">Visit or call a school. Tick every statement that is true of them.</p>
+<div class="card" id="flags"></div>
+<div class="card"><b id="vt">Tick what applies</b><div class="meter"><i id="mb"></i></div><div id="vd" class="tag">Risk score: 0</div></div>
+</section>
+
+<section id="s3">
+<h2>Real cost estimator</h2>
+<p class="sub">Schools advertise the 40-hour minimum. Many students need more. Move the sliders to match the quote you were given.</p>
+<div class="card">
+<div class="row"><label>Flight hours you’ll actually need <span id="vh"></span></label><input type="range" id="h" min="40" max="90" value="65"></div>
+<div class="row"><label>Aircraft rental per hour <span id="vr"></span></label><input type="range" id="r" min="100" max="260" step="5" value="175"></div>
+<div class="row"><label>Instructor per hour <span id="vi"></span></label><input type="range" id="i" min="45" max="100" step="5" value="65"></div>
+<div class="row"><label>Ground instruction hours <span id="vg"></span></label><input type="range" id="g" min="0" max="60" value="25"></div>
+</div>
+<div class="card"><table id="tb"></table></div>
+<p class="note">Estimates only. Prices vary widely by region and aircraft. Assumptions: instructor is present for 70% of flight hours, and fixed costs total $2,075 ($250 medical, $175 written test, $1,000 checkride fee, $350 headset, $300 books and software). The 40-hour line uses the same ground instruction. Under Part 141, the minimum can be 35 hours. Ask your school for current figures in writing.</p>
+</section>
+
+<section id="s4">
+<h2>Your 10-minute playbook</h2>
+<p class="sub">Ask these. A good school answers plainly and in writing.</p>
+<div id="pb"></div>
+<div class="card"><b>Do these before paying a deposit</b>
+<ol style="padding-left:20px;margin:8px 0 0"><li>Get an FAA medical exam first. Rules and a doctor search are on faa.gov.</li><li>Take a discovery flight at two different schools.</li><li>Ask to speak with two current students and one who left.</li><li>Read the full training agreement and refund terms at home.</li><li>Never pay a large sum upfront without written refund protection.</li></ol>
+<button class="btn" style="margin-top:14px" onclick="copyQ()" id="cp">Copy all questions</button></div>
+<p class="note"><b>Sources:</b> 14 CFR §61.109 (40-hour Part 61 minimum); FAA hourly-requirements FAQ and Pilot’s Handbook of Aeronautical Knowledge (60 to 75 hour typical range); AOPA flight-training research (70 to 80% dropout estimate, c. 2011); faa.gov student pilot certificate and medical pages. Reviewed 7 December 2026.</p>
+<p class="note">General educational guidance, not legal or professional advice. Verify requirements with the FAA and your school. Regret themes are drawn from common patterns reported by pilots and instructors, not from any one school.</p>
+</section>
+</main>
+
+<nav id="nav"></nav>
+
+<script>
+var T=[["Start","✈️"],["Regrets","💭"],["Scanner","🚩"],["Cost","💰"],["Playbook","📋"]];
+function $(i){return document.getElementById(i)}
+var nav=$('nav');
+T.forEach(function(t,n){var b=document.createElement('button');b.innerHTML='<span class="i">'+t[1]+'</span>'+t[0];b.onclick=function(){go(n)};nav.appendChild(b)});
+function go(n){document.querySelectorAll('section').forEach(function(s,k){s.classList.toggle('on',k==n)});[].forEach.call(nav.children,function(b,k){b.classList.toggle('on',k==n)});window.scrollTo(0,0)}
+go(0);
+// count-up hook
+(function(){var n=0,t=80,e=$('cnt');var id=setInterval(function(){n+=2;if(n>=t){n=t;clearInterval(id)}e.textContent=n<t?'~'+n+'%':'70–80%'},25);})();
+// quiz
+var Q=[["The 40-hour minimum is how long most people take to earn a private certificate.",false,"The FAA minimum is 40 hours, but the FAA cites a typical 60 to 75 hours. Budget for the average, not the minimum."],
+["Prepaying a big block of hours can leave you stranded if the school closes or raises prices.",true,"Prepaid money is only as safe as the school’s finances and your refund terms. Pay as you go, or use escrow and written refund terms."],
+["You should get your FAA medical before spending thousands on lessons.",true,"Some students find out late that a condition blocks or delays their medical. A medical exam costs little compared to months of training."],
+["If a school has lots of planes, you will always get to fly when you want.",false,"Planes in maintenance, too few instructors and weather backlog cause long gaps. Gaps mean relearning and extra hours."]];
+var score=0,done=0,qd=$('quiz');
+function build(){score=0;done=0;qd.innerHTML='';$('qres').style.display='none';
+Q.forEach(function(q,k){var d=document.createElement('div');d.className='card q';
+d.innerHTML='<b>'+q[0]+'</b><div class="opts"><button>True</button><button>False</button></div><div class="ans"></div>';
+var bs=d.querySelectorAll('button'),a=d.querySelector('.ans');
+bs.forEach(function(b,v){b.onclick=function(){if(a.classList.contains('show'))return;var pick=v==0,ok=pick===q[1];if(ok)score++;done++;
+bs[v].classList.add(ok?'right':'wrong');if(!ok)bs[q[1]?0:1].classList.add('right');a.textContent=(ok?'Correct. ':'Not quite. ')+q[2];a.classList.add('show');
+if(done==Q.length){$('qres').style.display='block';$('qscore').textContent='You got '+score+' of '+Q.length+'.'}}});
+qd.appendChild(d)})}
+function retry(){build();window.scrollTo(0,0)}
+build();
+// regrets
+var R=[
+["Student","Paying for a pile of hours upfront","Block-hour deals save a little but lock you in. If the school folds, your instructor leaves or you hate the fleet, getting money back can be hard.","Pay as you go or in small chunks. Get refund terms in writing."],
+["Student","Skipping the medical","Some students learn late that a medical issue delays or blocks them. A medical and student pilot certificate are required before solo flight, and special issuance can take months.","Book the exam with an FAA aviation medical examiner before lesson one."],
+["Student","Flying once a month","Long gaps force you to relearn skills. Students who fly 2 to 3 times a week finish sooner and spend less overall.","Only start when your schedule and money allow steady training."],
+["Student","Instructor turnover","Many instructors are building hours for the airlines and move on. Each change resets rapport and sometimes the training plan.","Ask how long instructors usually stay and what happens when yours leaves."],
+["Student","Not studying on the ground","Burning expensive airplane time learning what you could read at home is the most common money leak.","Finish ground study ahead of each lesson. Use the cheapest practice time."],
+["Student","Ignoring your gut about the instructor","A mismatch with your instructor’s style slows you down. Switching feels awkward but is normal and fine.","Ask for a different instructor early. It is your training."],
+["Private","Rushing to the checkride unready","Showing up underprepared leads to a failed checkride and extra fees. Overconfident students often skip oral prep.","Do mock orals with someone other than your own instructor."],
+["Private","Buying an airplane too soon","New pilots buy before knowing what they need. Ownership costs for insurance, hangar and maintenance add up even when parked.","Fly rentals for a year. Learn what you really use first."],
+["Private","Not getting proficient after the checkride","A certificate is a license to learn. Skills fade fast without regular practice.","Schedule recurrent flights with an instructor and set a minimum hours target."],
+["Veteran","Pushing on into bad weather","Continued flight into deteriorating weather is a classic killer. Experienced pilots often say it was a trip they felt pressure to finish.","Set personal minimums on the ground. Pick an out and use it."],
+["Veteran","Skipping the preflight when in a hurry","Fuel, oil, controls and paperwork get rushed. Most issues are preventable with a thorough checklist.","Never let a schedule shorten the checklist."],
+["Veteran","Complacency after thousands of hours","Experience can breed shortcuts. Many incidents involve high-time pilots who stopped using checklists.","Fly with a fresh instructor once a year and ask for brutal feedback."],
+["Airline path","Taking huge loans for a fast-track program","Some pilots regret debt that outlasts early career pay. Hiring cycles change.","Compare total cost, placement outcomes and loan terms. Ask for graduate employment data."]];
+var cats=["All","Student","Private","Veteran","Airline path"],cur="All",ch=$('chips'),rg=$('reg');
+cats.forEach(function(c){var b=document.createElement('button');b.className='chip'+(c=='All'?' on':'');b.textContent=c;b.onclick=function(){cur=c;[].forEach.call(ch.children,function(x){x.classList.toggle('on',x===b)});draw()};ch.appendChild(b)});
+function draw(){rg.innerHTML='';R.filter(function(r){return cur=='All'||r[0]==cur}).forEach(function(r){var d=document.createElement('details');d.innerHTML='<summary><span>'+r[1]+'<br><span class="tag">'+r[0]+'</span></span></summary><div class="b">'+r[2]+'<br><br><b>Fix: </b>'+r[3]+'</div>';rg.appendChild(d)})}
+draw();
+// red flags
+var F=[["Won’t put costs, refund terms or hour estimates in writing",3,"Vague promises are a major warning sign."],
+["Pressures you to pay a large sum now or the price goes up",3,"Real quality schools let you think."],
+["Quotes only the 40-hour minimum",2,"Average completion takes longer."],
+["Won’t let you talk to current or former students",2,"Schools proud of results let you ask."],
+["Instructors are mostly brand new and change often",2,"Churn slows your progress."],
+["Planes are often grounded or unavailable to book",2,"Scheduling gaps cost you hours."],
+["Can’t show checkride pass rates or completion rates",2,"Ask for the numbers. Hesitation says plenty."],
+["Dodges questions about maintenance or fleet age",2,"Aircraft condition is a safety matter."],
+["Refuses to separate costs for fuel, instructor and fees",1,"Hidden extras inflate real cost."],
+["No discovery flight or trial lesson offered",1,"You should test before committing."],
+["Guarantees you a job or a fixed finish date",3,"Nobody can guarantee either."],
+["Online reviews mention surprise charges or hard-to-get refunds",2,"Look for patterns, not one-offs."]];
+var fl=$('flags'),max=F.reduce(function(a,f){return a+f[1]},0);
+F.forEach(function(f,k){var l=document.createElement('label');l.className='flag';l.innerHTML='<input type="checkbox"><span>'+f[0]+'<small>'+f[2]+'</small></span>';l.querySelector('input').onchange=calc;fl.appendChild(l)});
+function calc(){var s=0;[].forEach.call(fl.querySelectorAll('input'),function(c,k){if(c.checked)s+=F[k][1]});
+var p=Math.round(s/max*100),m=$('mb');m.style.width=Math.max(p,3)+'%';
+var v,c;var big=0;[].forEach.call(fl.querySelectorAll('input'),function(c,k){if(c.checked&&F[k][1]==3)big=1});
+if(s==0){v='Tick what applies';c='var(--ok)'}else if(s<=2&&!big){v='Low concern. Still verify the details.';c='var(--ok)'}else if(s<=8){v='Caution. Push for answers in writing.';c='var(--wn)'}else{v='High risk. Walk away or get a second opinion.';c='var(--ac)'}
+m.style.background=c;$('vt').textContent=v;$('vd').textContent='Risk score: '+s+' of '+max}
+// cost
+var ids=['h','r','i','g'];function money(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function cost(){var h=+$('h').value,r=+$('r').value,i=+$('i').value,g=+$('g').value;
+$('vh').textContent=h+' hrs';$('vr').textContent='$'+r;$('vi').textContent='$'+i;$('vg').textContent=g+' hrs';
+var fl=h*r,ins=(h*.7)*i,gr=g*i,fx=250+175+1000+350+300,tot=fl+ins+gr+fx,adv=40*(r+i*.7)+gr+fx;
+$('tb').innerHTML='<tr><td>Aircraft time</td><td>'+money(fl)+'</td></tr><tr><td>Flight instruction</td><td>'+money(ins)+'</td></tr><tr><td>Ground instruction</td><td>'+money(gr)+'</td></tr><tr><td>Medical, tests, checkride, gear</td><td>'+money(fx)+'</td></tr><tr class="tot"><td>Realistic total</td><td>'+money(tot)+'</td></tr><tr><td>If you only needed 40 hrs</td><td>'+money(adv)+'</td></tr><tr><td>Gap you must be ready for</td><td style="color:var(--ac)">'+money(tot-adv)+'</td></tr>'}
+ids.forEach(function(x){$(x).oninput=cost});cost();
+// playbook
+var P=[["Money","What is the total cost if I need 65 hours, in writing?","What are the refund terms if I stop, or if you close?","Is my money held in escrow, or do I pay as I go?"],
+["People","How many instructors left in the past year?","Can I speak with two current students and one who left?","Can I change instructors without penalty?"],
+["Planes","How many planes are in service, and how many are down for maintenance?","How far ahead must I book, and what is the cancellation policy?","What happens when weather cancels?"],
+["Results","What share of students finish, and how long does it take on average?","What is your checkride first-time pass rate?","How many students quit and why?"]];
+var pb=$('pb');P.forEach(function(g){var d=document.createElement('details');d.innerHTML='<summary>'+g[0]+'</summary><div class="b">'+g.slice(1).map(function(q){return '<div class="script">'+q+'</div>'}).join('')+'</div>';pb.appendChild(d)});
+function copyQ(){var t='Questions to ask a flight school:\n\n'+P.map(function(g){return g[0]+'\n'+g.slice(1).map(function(q){return '- '+q}).join('\n')}).join('\n\n');
+var b=$('cp');try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'},function(){b.textContent='Copy failed. Select text manually.'})}catch(e){b.textContent='Copy failed. Select text manually.'}}
+</script></body></html>
